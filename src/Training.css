@@ -1,0 +1,289 @@
+body {
+  background: #000000;
+  color: #f5f5f5;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+}
+
+.training-container {
+  background: rgba(57, 48, 83, 0.95);
+  color: #f5f5f5;
+  border-radius: 20px;
+  padding: 2.5em 2em 2em 2em;
+  box-shadow: 0 8px 32px rgba(24,18,43,0.25);
+  margin: 3em auto;
+  max-width: 420px;
+  width: 95vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(2px);
+  animation: fadeIn 0.7s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.training-container h2 {
+  margin-bottom: 1.2em;
+  font-size: 1.7em;
+  color: #A084E8;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 0.5em;
+  margin-bottom: 1.5em;
+}
+
+th, td {
+  padding: 0.8em 0.5em;
+  text-align: left;
+  border-radius: 10px;
+}
+
+th {
+  background: #18122B;
+  color: #A084E8;
+  font-weight: 600;
+  font-size: 1em;
+  border-bottom: 2px solid #A084E8;
+}
+
+tr {
+  background: #28243c;
+  transition: box-shadow 0.2s, background 0.2s;
+}
+
+tr:hover {
+  background: #2d2346;
+  box-shadow: 0 2px 8px rgba(160,132,232,0.12);
+}
+
+td {
+  font-size: 1em;
+  transition: text-decoration 0.2s;
+}
+
+input[type="checkbox"] {
+  accent-color: #A084E8;
+  width: 1.3em;
+  height: 1.3em;
+  cursor: pointer;
+  transition: accent-color 0.2s;
+}
+
+p {
+  margin-top: 1.5em;
+  font-size: 1.15em;
+  color: #A084E8;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 600px) {
+  .training-container {
+    padding: 1em;
+    max-width: 98vw;
+    margin: 1em auto;
+  }
+  table, th, td {
+    font-size: 0.95em;
+    padding: 0.5em;
+  }
+  h2 {
+    font-size: 1.2em;
+  }
+}
+/* Fondo global y tipografía /
+body {
+  background: linear-gradient(to bottom, #0d0b1e, #1a1536);
+  color: #f5f5f5;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/ Contenedor principal /
+.training-container {
+  width: 100%;
+  padding: 2em 1em;
+  box-sizing: border-box;
+  animation: fadeIn 0.7s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/ Animación de entrada /
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/ Encabezado /
+.training-container h2 {
+  margin-bottom: 1.5em;
+  font-size: 1.9em;
+  color: #A084E8;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/ Botones de deporte /
+.sport-selector {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6em;
+  margin-bottom: 2em;
+}
+
+.sport-selector button {
+  background: #28243c;
+  border: none;
+  color: #f5f5f5;
+  padding: 0.6em 1em;
+  border-radius: 8px;
+  font-size: 0.95em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sport-selector .selected {
+  background: #A084E8;
+  font-weight: bold;
+  color: #1a132f;
+}
+
+.sport-selector button:hover {
+  background: #574f74;
+}
+
+/ Tabla de rutina */
+table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 0.6em;
+  margin-bottom: 1.5em;
+}
+
+th, td {
+  padding: 0.75em 0.5em;
+  text-align: center;
+  border-radius: 10px;
+}
+
+th {
+  background: #18122B;
+  color: #A084E8;
+  font-weight: 600;
+  font-size: 1em;
+  border-bottom: 2px solid #A084E8;
+}
+
+tr {
+  background: #28243c;
+  transition: background 0.2s ease;
+}
+
+tr:hover {
+  background: #2d2346;
+}
+
+td {
+  font-size: 0.95em;
+}
+
+input[type="text"], input[type="number"] {
+  width: 80%;
+  padding: 0.4em;
+  border-radius: 5px;
+  background: #1f1b2f;
+  border: 1px solid #555;
+  color: #f5f5f5;
+  font-size: 0.95em;
+}
+
+input[type="checkbox"] {
+  width: 1.2em;
+  height: 1.2em;
+  accent-color: #A084E8;
+  cursor: pointer;
+}
+
+/* Botón de agregar ejercicio /
+button {
+  margin-top: 0.8em;
+  padding: 0.6em 1em;
+  border: none;
+  border-radius: 8px;
+  background: #A084E8;
+  color: #1a132f;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #b8a3f2;
+}
+
+/ Texto de resumen /
+p {
+  margin-top: 1.5em;
+  font-size: 1.1em;
+  color: #A084E8;
+  text-align: center;
+  font-weight: 500;
+}
+
+/ Sugerencias de IA /
+h4 {
+  font-size: 1.1em;
+  color: #b5a4ff;
+  margin-top: 2em;
+  text-align: center;
+}
+
+ul {
+  list-style: disc;
+  padding-left: 2em;
+  font-size: 0.95em;
+  color: #ddd;
+}
+
+ul li {
+  margin-bottom: 0.5em;
+}
+
+/ Responsividad */
+@media (max-width: 600px) {
+  .training-container {
+    padding: 1.2em 1em;
+  }
+
+  table, th, td {
+    font-size: 0.9em;
+    padding: 0.5em;
+  }
+
+  .sport-selector button {
+    font-size: 0.85em;
+    padding: 0.5em 0.8em;
+  }
+
+  h2 {
+    font-size: 1.5em;
+  }
+}
